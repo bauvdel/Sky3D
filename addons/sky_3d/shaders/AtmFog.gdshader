@@ -34,7 +34,7 @@ uniform vec3 atm_moon_partial_mie_phase;
 uniform vec4 atm_moon_mie_tint: source_color = vec4(.13, .18, .29, 1.);
 uniform float atm_moon_mie_intensity = .7;
 
-uniform sampler2D DEPTH_TEXTURE : hint_depth_texture, filter_linear_mipmap;
+uniform sampler2D DEPTH_TEXTURE : hint_depth_texture, filter_linear;
 
 #include "Common.gdshaderinc"
 
